@@ -1075,6 +1075,89 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OC09600:OC09600"
 			(pin_names
 				(offset 1.016)
@@ -1978,12 +2061,24 @@
 		(uuid "7a361558-3fed-4ace-9ebf-093da459422b")
 	)
 	(no_connect
+		(at 231.14 21.59)
+		(uuid "7f226f00-89f8-4eb3-83fb-28399f4e7322")
+	)
+	(no_connect
 		(at 134.62 85.09)
 		(uuid "865eba6d-bb49-4b33-af2d-92998487031d")
 	)
 	(no_connect
 		(at 175.26 125.73)
 		(uuid "9211df0e-2a21-4388-a740-50abdcbd147e")
+	)
+	(no_connect
+		(at 237.49 21.59)
+		(uuid "9b9b8f97-12a4-4505-8e81-eb492a3f3c49")
+	)
+	(no_connect
+		(at 212.09 21.59)
+		(uuid "9bb3aa2c-42a3-4bbc-b7b8-541c768988dc")
 	)
 	(no_connect
 		(at 175.26 113.03)
@@ -2004,6 +2099,10 @@
 	(no_connect
 		(at 175.26 82.55)
 		(uuid "cd8619a2-bad2-49bd-a308-7c77fab75cc9")
+	)
+	(no_connect
+		(at 218.44 21.59)
+		(uuid "d37e296a-94db-4612-8961-fa4f0c41f7a5")
 	)
 	(no_connect
 		(at 245.11 101.6)
@@ -2040,6 +2139,26 @@
 			(type default)
 		)
 		(uuid "2a988358-392a-4c79-8470-00766d2c15dd")
+	)
+	(wire
+		(pts
+			(xy 128.27 80.01) (xy 134.62 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b1e49a0-5506-465e-a1fa-12aa1326c8be")
+	)
+	(wire
+		(pts
+			(xy 106.68 115.57) (xy 109.22 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30ff38d7-dce8-49eb-b0c8-720a63cd6987")
 	)
 	(wire
 		(pts
@@ -2153,6 +2272,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 115.57) (xy 109.22 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d37b56-520c-4406-8b9d-9d5a33e9c294")
+	)
+	(wire
+		(pts
 			(xy 245.11 91.44) (xy 246.38 91.44)
 		)
 		(stroke
@@ -2243,16 +2372,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 80.01) (xy 134.62 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcfdbca0-c03c-4830-9f5f-1885f73c2ab6")
-	)
-	(wire
-		(pts
 			(xy 175.26 107.95) (xy 179.07 107.95)
 		)
 		(stroke
@@ -2270,26 +2389,6 @@
 			(type default)
 		)
 		(uuid "f4b52e5a-4059-441d-a5a4-0b1978d00660")
-	)
-	(wire
-		(pts
-			(xy 109.22 115.57) (xy 109.22 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa403772-985c-4a71-9e13-9c25e25a1cdc")
-	)
-	(wire
-		(pts
-			(xy 106.68 115.57) (xy 109.22 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fda3cbd4-f5c2-4187-872f-a460a0f1fe98")
 	)
 	(global_label "3v3"
 		(shape input)
@@ -3241,6 +3340,70 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 52.07 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "364b7fc9-87b1-4cf1-b767-8ddaa7c9315c")
+		(property "Reference" "H2"
+			(at 54.61 152.3999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 54.61 154.9399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 52.07 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 52.07 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Neomotion"
+				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 247.65 109.22 90)
 		(unit 1)
@@ -3654,6 +3817,198 @@
 			(project ""
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 52.07 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2ac1442-6542-4c68-bd43-47900943eeed")
+		(property "Reference" "H3"
+			(at 54.61 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 54.61 161.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 52.07 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 52.07 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Neomotion"
+				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 52.07 166.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba0b94ef-4370-4f50-bfa9-b6cbe078fd02")
+		(property "Reference" "H4"
+			(at 54.61 165.0999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 54.61 167.6399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 52.07 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 52.07 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Neomotion"
+				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 52.07 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0ad0cba-d28b-4420-a828-cde5b2d11aa6")
+		(property "Reference" "H1"
+			(at 54.61 146.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 54.61 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 52.07 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 52.07 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
+					(reference "H1")
 					(unit 1)
 				)
 			)
