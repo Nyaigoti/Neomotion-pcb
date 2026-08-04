@@ -1,4 +1,18 @@
-27255476085794219
+27275107339410062
+35WR100KLFTR
+TRIM_35WR100KLFTR
+
+
+0
+3
+3
+1932788-1
+TE_1932788-1
+
+
+0
+11
+11
 AT24C128C-SSHM-B
 SOIC127P600X175-8N
 
@@ -2827,6 +2841,20 @@ XTAL_C3E-8.000-18-1020-X-R
 0
 4
 4
+CMC-5042PF-AC
+CUI_CMC-5042PF-AC
+
+
+0
+2
+2
+CP2102N-A02-GQFN20
+WFQFN-20
+
+
+0
+21
+21
 Calibration_Scale
 Gauge_10mm_Type1_CopperTop
 Gauge, Massstab, 10mm, CopperTop, Type 1,
@@ -62215,6 +62243,20 @@ One digit LED 7 segment SA39-11 SC39-11 SA39-12 SC39-12
 0
 10
 10
+ESP32-DEVKITC-32UE
+ESPRESSIF_ESP32-DEVKITC-32UE
+
+
+0
+38
+38
+FBMJ2125HM330-T
+BEADC2012X105N
+
+
+0
+2
+2
 Ferrite_THT
 LairdTech_28C0236-0JW-10
 Ferrite, vertical, LairdTech 28C0236-0JW-10, https://assets.lairdtech.com/home/brandworld/files/28C0236-0JW-10.pdf, JW Miller core https://www.bourns.com/products/magnetic-products/j.w.-miller-through-hole-ferrite-beads-emi-filters
@@ -63293,6 +63335,13 @@ GDT 3R-6
 0
 3
 3
+GSD090012SEU
+AMPHENOL_GSD090012SEU
+
+
+0
+15
+15
 Heatsink
 Heatsink_35x26mm_1xFixation3mm_Fischer-SK486-35
 Heatsink, 35mm x 26mm, 1x Fixation 3mm, Fischer SK486-35
@@ -71826,6 +71875,13 @@ Yellow 5381 Series LED
 0
 2
 2
+MAX4466EXK
+SOT65P210X110-5N
+
+
+0
+5
+5
 MAX30102
 max30102
 
@@ -100806,6 +100862,13 @@ Logo WEEE
 0
 0
 0
+TEMT6000X01
+TRANS_TEMT6000X01
+
+
+0
+3
+3
 TPS63802DLAR
 VREG_TPS63802DLAR
 
@@ -107169,6 +107232,13 @@ igbt diode module
 0
 25
 25
+USLPT2819DT2TR
+SW_USLPT2819DT2TR
+
+
+0
+4
+4
 Valve
 Valve_ECC-83-1
 Valve ECC-83-1 round pins
@@ -107953,3 +108023,10 @@ Varistor VF
 0
 2
 2
+W25Q32JVSSIQ
+SOIC127P790X216-8N
+
+
+0
+8
+8

@@ -5,6 +5,169 @@
 	(uuid "e017524d-ed71-41c6-a00e-3ea89dfa4924")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DEVKIT_V1_ESP32-WROOM-32:DEVKIT_V1_ESP32-WROOM-32"
 			(pin_names
 				(offset 1.016)
@@ -1973,10 +2136,6 @@
 		)
 	)
 	(no_connect
-		(at 134.62 125.73)
-		(uuid "024b8d16-fdf5-4832-9649-47b40eaf731a")
-	)
-	(no_connect
 		(at 175.26 110.49)
 		(uuid "0b4cc0fb-c9be-485c-bb47-97026a31c8c0")
 	)
@@ -2122,6 +2281,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 44.45) (xy 119.38 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18031479-3259-41a2-b015-55ae4a1eb1b5")
+	)
+	(wire
+		(pts
 			(xy 175.26 80.01) (xy 177.8 80.01)
 		)
 		(stroke
@@ -2179,6 +2348,16 @@
 			(type default)
 		)
 		(uuid "49ac0d71-d1a5-430e-941e-47d6b772ec40")
+	)
+	(wire
+		(pts
+			(xy 118.11 46.99) (xy 118.11 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c6b9ed7-ad89-4023-b1b0-5080dc84a275")
 	)
 	(wire
 		(pts
@@ -2302,6 +2481,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 46.99) (xy 118.11 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97fa5ab2-33c0-454c-8fb4-ea013f1f607f")
+	)
+	(wire
+		(pts
 			(xy 210.82 101.6) (xy 214.63 101.6)
 		)
 		(stroke
@@ -2379,6 +2568,16 @@
 			(type default)
 		)
 		(uuid "e24b410c-82f4-4c79-91f6-a42790c9bec4")
+	)
+	(wire
+		(pts
+			(xy 132.08 125.73) (xy 134.62 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb69128a-9ad9-4ee5-b512-c038d01db7d3")
 	)
 	(wire
 		(pts
@@ -2676,6 +2875,28 @@
 			)
 		)
 	)
+	(global_label "5V"
+		(shape input)
+		(at 119.38 44.45 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83472c21-ce35-4f5a-9e6e-9c9ac460f44a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.6633 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "3v3"
 		(shape input)
 		(at 246.38 91.44 0)
@@ -2738,6 +2959,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5V"
+		(shape input)
+		(at 132.08 125.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b5465ad1-c92b-45bd-843b-e8efae7f1e55")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 126.7967 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -3176,7 +3419,7 @@
 			(uuid "bf3e9139-8a25-4c6a-9468-0bce842fa755")
 		)
 		(instances
-			(project ""
+			(project "Neomotion"
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "U1")
 					(unit 1)
@@ -3264,7 +3507,7 @@
 			(uuid "b6f5759e-243d-4442-a8f5-77c0093100b7")
 		)
 		(instances
-			(project ""
+			(project "Neomotion"
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "U4")
 					(unit 1)
@@ -3682,9 +3925,142 @@
 			(uuid "1f9f6c75-ccb1-46c5-9ecd-1c777d5739a9")
 		)
 		(instances
-			(project ""
+			(project "Neomotion"
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 118.11 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5552ae70-e4f6-4472-a51e-44f491df4f0d")
+		(property "Reference" "#PWR07"
+			(at 118.11 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.11 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9b7a4987-1f79-4eb6-8a94-41cd30b8569c")
+		)
+		(instances
+			(project "Neomotion"
+				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 110.49 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "568b9532-adc3-4bae-9888-4438164bdc84")
+		(property "Reference" "J1"
+			(at 113.03 39.878 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 115.57 42.164 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical"
+			(at 110.49 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 110.49 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 110.49 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2be6a8e1-1d53-4372-9dd1-fe05541b5aaf")
+		)
+		(pin "2"
+			(uuid "8194ea7e-f4f3-4952-a73f-432f613736a8")
+		)
+		(instances
+			(project "Neomotion"
+				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -3814,7 +4190,7 @@
 			(uuid "91d7afe7-d937-44a5-91e3-2891949f95bb")
 		)
 		(instances
-			(project ""
+			(project "Neomotion"
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "#PWR01")
 					(unit 1)
@@ -4006,7 +4382,7 @@
 			)
 		)
 		(instances
-			(project ""
+			(project "Neomotion"
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "H1")
 					(unit 1)
@@ -4233,7 +4609,7 @@
 			(uuid "a6ac9be0-6a31-44fa-8d8d-c91da4b39e7f")
 		)
 		(instances
-			(project ""
+			(project "Neomotion"
 				(path "/e017524d-ed71-41c6-a00e-3ea89dfa4924"
 					(reference "U3")
 					(unit 1)
